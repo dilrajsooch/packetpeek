@@ -1,0 +1,7 @@
+# PacketPeek runtime dependencies: NONE.
+#
+# PacketPeek runs on the Python standard library only (struct, socket,
+# argparse, json, dataclasses). There are no third-party runtime packages.
+#
+# Development / testing only (not required to run the tool):
+#   pytest>=7.0

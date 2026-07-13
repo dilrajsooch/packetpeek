@@ -1,0 +1,24 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Packaging / build artifacts
+*.egg-info/
+build/
+dist/
+
+# Coverage
+.coverage
+
+# OS cruft
+.DS_Store
+
+# NOTE: sample_data/sample.pcap is an intentional committed fixture.
+# Do NOT add *.pcap here.
